@@ -1,0 +1,14 @@
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\RockPaperScissors.GeneratedMSBuildEditorConfig.editorconfig
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\RockPaperScissors.AssemblyInfoInputs.cache
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\RockPaperScissors.AssemblyInfo.cs
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\RockPaperScissors.csproj.CoreCompileInputs.cache
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\bin\Debug\net9.0\RockPaperScissors.exe
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\bin\Debug\net9.0\RockPaperScissors.deps.json
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\bin\Debug\net9.0\RockPaperScissors.runtimeconfig.json
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\bin\Debug\net9.0\RockPaperScissors.dll
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\bin\Debug\net9.0\RockPaperScissors.pdb
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\RockPaperScissors.dll
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\refint\RockPaperScissors.dll
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\RockPaperScissors.pdb
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\RockPaperScissors.genruntimeconfig.cache
+C:\csc180\SMU\SPR2025-CSC180\RockPaperScissors\obj\Debug\net9.0\ref\RockPaperScissors.dll
